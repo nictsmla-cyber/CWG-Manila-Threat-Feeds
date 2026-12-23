@@ -1,0 +1,8 @@
+# CWG Manila Threat Intelligence Feed
+# IPv4 Malicious IP List
+
+66.132.195.99
+66.132.159.143
+66.132.172.199
+20.40.233.168
+20.168.124.38
